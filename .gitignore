@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+.cache/
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (too large for git)
+# ML model caches
+backend/ml-models/cache/
+backend/**/cache/
+**/models--*/
+**/*.safetensors
+**/*.bin
+ml-models/
+ml-models/data/raw/
+*.csv
+*.pkl
+*.h5
+
+# Models (use git-lfs)
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Logs
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Build artifacts
+*.pyc
+*.pyo
+.eggs/
+
+# Large model cache
+backend/ml-models/cache/
+*.safetensors
+*.msgpack
+backend/ml-models/
+
+# Large documentation files
+*.pptx
+*.pdf
